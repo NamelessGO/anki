@@ -292,6 +292,7 @@ class AnkiQt(QMainWindow):
             self.closeFires = False
             self.close()
             self.closeFires = True
+            self.deleteLater()
 
     def setupProfile(self) -> None:
         if self.pm.meta["firstRun"]:
